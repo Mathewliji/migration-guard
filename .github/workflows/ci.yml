@@ -19,7 +19,7 @@ jobs:
       - run: pip install pytest ruff
       - run: ruff check .
       - run: pytest -q
-      - name: Dogfood: the dangerous fixtures must be blocked
+      - name: "Dogfood: the dangerous fixtures must be blocked"
         run: |
           python scripts/migration_guard.py tests/fixtures/sql/001_dangerous.sql --fail-on block && exit 1 || [ $? -eq 2 ]
       - run: python tools/build_skill.py
