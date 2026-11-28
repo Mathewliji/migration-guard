@@ -6,6 +6,8 @@ Some migrations look harmless and still cause outages: an index built without `C
 
 Works as a skill for Claude Code, Codex, Cursor and other agents, and as a plain CLI or CI gate.
 
+**➜ [Get Migration Guard on Agensi](https://www.agensi.io/skills/migration-guard-catch-downtime-causing-database-migrations)** (free)
+
 ```
 ## Migration Guard: ⛔ BLOCK
 
@@ -43,7 +45,10 @@ The checker was run on **1,760 real migrations** from three large open-source pr
 
 ## Use it
 
-### As an agent skill (Claude Code)
+### From the Agensi marketplace
+Add it to your agent from **[its Agensi listing](https://www.agensi.io/skills/migration-guard-catch-downtime-causing-database-migrations)**. It loads straight into Claude Code, Codex, Cursor, Gemini CLI and other SKILL.md agents.
+
+### As an agent skill (Claude Code, from source)
 ```bash
 git clone https://github.com/Mathewliji/migration-guard ~/.claude/skills/migration-guard
 ```
